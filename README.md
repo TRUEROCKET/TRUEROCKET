@@ -14,7 +14,7 @@
 <details>         
 <summary></summary> 
 <sub>i am a rocket ID, predominantly<br></sub>
-<sup><b>stargazer, true rocket & <ins>scifi</ins></b> <br>
+<sup><b>stargazer, true rocket, captain & <ins>scifi</ins></b> <br>
 dbls bgwi. scifi dbls r larps<br> </sup> 
 <sub> i am also a mirror/selectivesharing</sub><br>
 <sup>  sword, boombox & skate yume
