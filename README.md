@@ -5,7 +5,7 @@
   <tr>
     <td>
       <div align="center">
-        <img align="center" src="https://files.catbox.moe/m4adpt.webp"> <br>
+        <img align="center" src="https://files.catbox.moe/13t9cj.gif"> <br>
         
 <sup>THE SHORT FUSE</sup> <br>
 ROCKET
