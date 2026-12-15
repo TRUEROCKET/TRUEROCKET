@@ -10,6 +10,7 @@
         <img align="center" src="https://files.catbox.moe/13t9cj.gif"> <br>
 <hr> <b>ROCKET</b>ㅤ<sup>or</sup>ㅤJET 🛦 <br>
 <sup>ANY/he 18yo genderfluid butch</sup> <br>
+<sub><ins>c+h</ins> & <ins>w2i</ins></sub>
 <details>         
 <summary></summary> 
 <sub>i am a rocket ID, predominantly<br></sub>
@@ -17,9 +18,9 @@
 dbls bgwi. scifi dbls r larps<br> </sup> 
 <sub> i am also a mirror/selectivesharing</sub><br>
 <sup>  sword, boombox & skate yume
-  <hr> i typically use this skin/ghub if I'm<br>
-  not in a great mood, or i just  <br>
-  dont feel like talking.
+  <hr> I'm very shy and reserved<br>
+  don't expect me to initiate convos<br>
+  sawry
       </td>
   </tr>
 </table>
