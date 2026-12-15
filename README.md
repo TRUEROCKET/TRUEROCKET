@@ -8,7 +8,18 @@
           ㅤㅤFROM THE ASHES OF CALAMITY?</sup> <br>
       <div align="center"> 
         <img align="center" src="https://files.catbox.moe/13t9cj.gif"> <br>
-<hr> ROCKETㅤ<sup>or</sup>ㅤJET 🛦 
+<hr> <b>ROCKET</b>ㅤ<sup>or</sup>ㅤJET 🛦 <br>
+<sup>ANY/he 18yo genderfluid butch</sup> <br>
+<details>         
+<summary></summary> 
+<sub>i am a rocket ID, predominantly<br></sub>
+<sup><b>stargazer, true rocket & <ins>scifi</ins></b> <br>
+dbls bgwi. scifi dbls r larps<br> </sup> 
+<sub> i am also a mirror/selectivesharing</sub><br>
+<sup>  sword, boombox & skate yume
+  <hr> i typically use this skin/ghub if I'm<br>
+  not in a great mood, or i just  <br>
+  dont feel like talking.
       </td>
   </tr>
 </table>
