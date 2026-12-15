@@ -8,7 +8,7 @@
           ㅤㅤFROM THE ASHES OF CALAMITY?</sup> <br>
       <div align="center"> 
         <img align="center" src="https://files.catbox.moe/13t9cj.gif"> <br>
-<hr> $\text{\color{#fcb33a}ROCKETㅤ<sup>or</sup>ㅤJET 🛦}$ 
+<hr> ROCKETㅤ<sup>or</sup>ㅤJET 🛦 
       </td>
   </tr>
 </table>
