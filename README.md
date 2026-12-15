@@ -6,8 +6,7 @@
     <td>
       <sup>WHO SHALL EMERGE <br>
           ㅤㅤFROM THE ASHES OF CALAMITY?</sup> <br>
-      <div align="center">
-        <br>
+      <div align="center"> 
         <img align="center" src="https://files.catbox.moe/13t9cj.gif"> <br>
         
 
