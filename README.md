@@ -1,9 +1,14 @@
+
+  
   <div align="center">
 <table>
   <tr>
     <td>
       <div align="center">
-THE SHORT FUSE
+        <img align="center" src="https://files.catbox.moe/m4adpt.webp"> <br>
+        
+<sup>THE SHORT FUSE</sup> <br>
+ROCKET
       </td>
   </tr>
 </table>
