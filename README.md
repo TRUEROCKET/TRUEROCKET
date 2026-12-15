@@ -21,6 +21,10 @@ dbls bgwi. scifi dbls r larps<br> </sup>
   <hr> I'm very shy and reserved<br>
   don't expect me to initiate convos<br>
   sawry
+<br>
+<br> pt's rocket
+   <a href="https://github.com/pt-hall-of-media" target="_blank"> ☆</a> <a href="https://github.com/pt-fashion" target="_blank"> ☆</a> <a href="https://github.com/ponychievements" target="_blank"> ☆</a> <a href="https://github.com/piddlesjet" target="_blank"> ☆</a> 
+   <a href="https://github.com/THE-TEMPIST" target="_blank"> ☆</a> <a href="https://github.com/pt-everypony" target="_blank"> ☆</a></a> <a href="https://github.com/bug-town" target="_blank"> ☆</a> <a href="https://github.com/Knox-Event" target="_blank"> <a href="https://github.com/bug-town" target="_blank"> ☆</a> <a href="https://github.com/pony-town-nominations" target="_blank">☆</a>
       </td>
   </tr>
 </table>
